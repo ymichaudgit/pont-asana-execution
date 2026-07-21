@@ -1,0 +1,44 @@
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Secrets et configurations privées
+.env
+.env.*
+secrets/
+*.token
+*.key
+config.yaml
+config.local.yaml
+
+# Données opérationnelles Excel
+*.xlsx
+*.xlsm
+*.xls
+~$*.xlsx
+~$*.xlsm
+
+# Historique et rapports locaux
+historique/
+logs/
+backups/
+rapports/
+
+# IDE
+.vscode/
+.idea/
+
+# Construction
+dist/
+build/
+*.zip
